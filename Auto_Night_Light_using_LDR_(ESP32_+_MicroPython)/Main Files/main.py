@@ -1,6 +1,8 @@
 from machine import Pin, ADC
 from time import sleep
 
+import utils.transport
+import utils.session
 # Initialize LDR on ADC pin 34
 ldr = ADC(Pin(34))
 ldr.atten(ADC.ATTN_11DB)  # full range 0-3.3V
