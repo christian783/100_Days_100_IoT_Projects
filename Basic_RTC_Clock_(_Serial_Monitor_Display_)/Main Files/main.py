@@ -11,6 +11,8 @@ from machine import I2C, Pin
 import time
 import urtc
 
+import utils.transport
+import utils.session
 # ------------------------------------------------------------
 # Initialize I2C communication
 # For ESP8266:
